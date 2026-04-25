@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name = "author" content="Prabal Das">
+    <meta name="description" content="portfolio prabal das - Software Developer and Web Developer">
+    <meta name="keywords" content="prabal das, portfolio, web development, cybersecurity, machine learning">
+    <title>Prabal Das - Portfolio</title>
+    <link rel="stylesheet" href="styler.css">
+
+
+</head>
+<body>
+    <header> 
+        <div class="container">
+            <h1>Prabal Das</h1>
+            <nav>
+                <a href="#personal-information">personal information</a>
+                <a href="#career-goal">career goal</a>
+                <a href="#education">education</a>
+                <a href="#work-experience">work experience</a>
+                <a href="#skills">skills</a>
+                <a href="#hobbies">hobbies & achievements</a>
+            </nav>
+        </div>      
+    </header>
+
+    <section id="personal-information">
+        <h2>Personal Information</h2>
+        <img src="WhatsApp Image 2026-04-25 at 9.24.15 PM.jpeg" alt="Prabal Das"  width="120">
+        <ul>
+            <li><strong>Name:</strong> Prabal Das</li>
+            <li><strong>Email:</strong> prabaldas421@gmail.com</li>
+            <li><strong>Contact Number:</strong> 8822949518</li>
+            <li><strong>Location:</strong> Guwahati, Assam, India</li>
+            <li><strong>Course:</strong> B.Tech in Computer Science and Engineering </li>
+            <li><strong>College:</strong> Barak Valley Engineering College</li>
+        </ul>
+    </section>
+
+    <section id="career-goal">
+        <h2>Career Goal</h2>
+        <p>I want to build my career as a software developer. I am also interested in cybersecurity and enjoy learning about it. </p>
+        <p>Currently, I am focusing on web  development, machine learning, and core computer science subjects.
+            I am looking for opportunities where I can apply my skills and grow as a developer
+        </p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <table >
+            <thead>
+                <tr>
+                    <th>Degree</th>
+                    <th>Institution</th>
+                    <th>Result</th>
+                    <th>Year</th>
+    
+                </tr>
+            </thead>
+            <tbody>               
+                <tr>
+                    <td>B.Tech</td>
+                    <td>Barak Valley Engineering College</td>
+                    <td>6.3 / 10</td>
+                    <td>2024-Present</td>
+                </tr>
+                <tr>
+                    <td>12th</td>
+                    <td>Pathsala Sikshapith Senior Secondary School</td>
+                    <td>66%</td>
+                    <td>2021-2023</td>                   
+                </tr>
+                <tr>
+                    <td>10th</td>
+                    <td>Shankar Dev Sishu Vidya Niketan Choukhuty</td>
+                    <td>74.18%</td>
+                    <td>2021</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    
+    <section id="work-experience">
+        <h2>Work Experience</h2>
+
+        <ul>
+            <li><strong>Cybersecurity Intern - ENCODERSPRO Pvt. Ltd. (June 2025 - July 2025)</strong>
+            <br> 
+            Worked on practical cybersecurity tasks such as network security, OSINT, and digital forensics using Kali Linux, Wireshark, Nmap. Gained hands-on experience in incident response and corporate security practices.
+           </li>
+        
+
+           <li><strong>Portfolio Website Project</strong><br>
+               
+                A personal website to showcase my projects and skills.
+                <br>
+                <img src="https://i.ibb.co/Y4C96n0G/8-C0-F2-F85-47-E5-409-C-9-B59-8-BFF75-C9-BE22.png" alt="Portfolio Screenshot :" width="300">
+                <br>
+               <strong>Technologies:</strong>
+               <br>
+               <strong>Frontend:</strong> React, Vite, Tailwind CSS, Framer Motion
+               <br>
+               <strong>Backend:</strong> Node.js, Express.js, Nodemailer
+               <br>
+               <strong>Database:</strong> MongoDB, Mongoose
+           </li>
+           
+           <li><strong>Blood Donation and Emergency Finder (Frontend)</strong><br>
+            A web application to help users find blood donors and emergency services efficiently.
+            <br>
+            <strong>Technologies:</strong> React, Vite, Tailwind CSS, React Router, Context API
+
+           </li>
+
+           <li><strong>AI-Powered Code Review System (In Progress)</strong><br>
+             A system being developed to analyze code and provide feedback on errors, patterns, and improvements.
+             <br>
+             <strong>Technologies:</strong> HTML, CSS, JavaScript, FastAPI, Python, Pylint, Regex
+           </li>
+        
+        </ul>
+
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li><strong>Programming Languages: </strong>Python, C++, Java</li>
+            <li><strong>Web Development: </strong>HTML, CSS, Tailwind CSS, JavaScript, React, Node.js, Express.js, MongoDB, MySQL</li>
+            <li><strong>Tools & Platforms: </strong>SQLite, Git, Kali Linux, VS Code, Jupyter Notebook</li>
+            <li><strong>Core Subjects: </strong>Operating Systems, DBMS, Computer Networks, COA, Digital Logic</li>
+        </ul>
+    </section>
+
+    <section id="hobbies">
+        <h2>Hobbies & Achievements</h2>
+        <h3>Hobbies</h3>
+        <ul>
+            <li>Building and experimenting with web development projects.</li>
+            <li>Learning new technologies in AI and cybersecurity.</li>
+            <li>Regularly exploring new technology trends and updates.</li>
+            <li>Practicing problem-solving and programming.</li>
+        </ul>
+
+        <h3>Achievements</h3>
+        <ul>
+            <li>Currently focused on building skills and working on real-world projects.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; Prabal. All Rights Reserved</p>
+        <p>Last updated: <span id="lastUpdated"></span></p>
+    </footer>
+
+    <script>
+        const date = new Date();
+        document.getElementById("lastUpdated").textContent = date.toLocaleString();
+    </script>
+
+</body>
+</html>
